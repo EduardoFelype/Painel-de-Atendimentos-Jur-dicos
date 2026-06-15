@@ -1,0 +1,267 @@
+/* ===== Layout geral ===== */
+.dashboard {
+  padding: 16px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard h1 {
+  font-size: 1.5rem;
+  margin-bottom: 16px;
+}
+
+/* ===== KPIs ===== */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.kpi-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  border-top: 4px solid #ccc;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kpi-titulo {
+  font-size: 0.85rem;
+  color: #6b7280;
+  white-space: nowrap;
+}
+
+.kpi-valor {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* ===== Gráficos ===== */
+.graficos-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.grafico-container {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.grafico-container h3 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+/* ===== Seção de filtros + tabela ===== */
+.secao-tabela {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.tabela-topo {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.filtros {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filtros input,
+.filtros select {
+  padding: 8px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.filtros-busca {
+  flex: 1;
+}
+
+.botoes-exportar {
+  display: flex;
+  gap: 8px;
+}
+
+.botoes-exportar button,
+.paginacao button {
+  padding: 8px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.botoes-exportar button:hover,
+.paginacao button:hover:not(:disabled) {
+  background: #f3f4f6;
+}
+
+.paginacao button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ===== Tabela ===== */
+.tabela-atendimentos {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.tabela-atendimentos th,
+.tabela-atendimentos td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.tabela-atendimentos th {
+  background: #f9fafb;
+  font-weight: 600;
+}
+
+.tabela-vazia {
+  text-align: center;
+  padding: 24px;
+  color: #6b7280;
+}
+
+/* Badges de status */
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.status-concluído {
+  background: #22c55e;
+}
+
+.status-cancelado {
+  background: #ef4444;
+}
+
+.status-agendado {
+  background: #3b82f6;
+}
+
+/* ===== Paginação ===== */
+.paginacao {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+/* ===== Loading e erro ===== */
+.loading {
+  text-align: center;
+  padding: 24px;
+  color: #6b7280;
+}
+
+.erro {
+  text-align: center;
+  padding: 16px;
+  background: #fee2e2;
+  color: #991b1b;
+  border-radius: 6px;
+  margin-bottom: 16px;
+}
+
+/* Permite rolagem horizontal da tabela em telas estreitas */
+.secao-tabela {
+  overflow-x: auto;
+}
+
+/* ===== Responsivo: telas a partir de 768px ===== */
+@media (min-width: 768px) {
+  .kpi-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Em telas próximas de 768px o espaço de cada card é menor,
+     então reduzimos um pouco a fonte do título para caber em uma linha */
+  .kpi-card {
+    padding: 12px;
+  }
+
+  .kpi-titulo {
+    font-size: 0.75rem;
+  }
+
+  .kpi-valor {
+    font-size: 1.25rem;
+  }
+
+  .graficos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tabela-topo {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .filtros {
+    flex-direction: row;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .filtros-busca {
+    flex: 2 1 0;
+    min-width: 0;
+  }
+
+  .filtros select {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .botoes-exportar {
+    flex-shrink: 0;
+  }
+
+  .botoes-exportar button {
+    white-space: nowrap;
+  }
+}
+
+/* A partir de telas maiores, os valores dos KPIs voltam ao tamanho original */
+@media (min-width: 1024px) {
+  .kpi-card {
+    padding: 16px;
+  }
+
+  .kpi-titulo {
+    font-size: 0.85rem;
+  }
+
+  .kpi-valor {
+    font-size: 1.5rem;
+  }
+}
