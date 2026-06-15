@@ -1,0 +1,4992 @@
+[
+  {
+    "id": 46619,
+    "cliente": "Aline Souza Alves",
+    "data": "2021-04-09",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 347.37
+  },
+  {
+    "id": 46620,
+    "cliente": "Paulo Costa Moreira",
+    "data": "2021-04-09",
+    "hora": "09:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 562.37
+  },
+  {
+    "id": 46621,
+    "cliente": "Monique Nunes Souza",
+    "data": "2021-04-09",
+    "hora": "11:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1141.59
+  },
+  {
+    "id": 46622,
+    "cliente": "Nelson Martins Campos",
+    "data": "2021-04-09",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 204.55
+  },
+  {
+    "id": 46623,
+    "cliente": "Renata Castro Freitas",
+    "data": "2021-04-09",
+    "hora": "16:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 975.32
+  },
+  {
+    "id": 46624,
+    "cliente": "Felipe Costa Moura",
+    "data": "2021-04-09",
+    "hora": "16:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 823.54
+  },
+  {
+    "id": 46625,
+    "cliente": "Lucas Cardoso Marques",
+    "data": "2021-04-12",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 324.86
+  },
+  {
+    "id": 46626,
+    "cliente": "Hugo Reis Pinto",
+    "data": "2021-04-12",
+    "hora": "09:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 354.99
+  },
+  {
+    "id": 46627,
+    "cliente": "Vinícius Monteiro Costa",
+    "data": "2021-04-12",
+    "hora": "09:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 359.07
+  },
+  {
+    "id": 46628,
+    "cliente": "Sônia Pinto Araújo",
+    "data": "2021-04-12",
+    "hora": "10:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 503.63
+  },
+  {
+    "id": 46629,
+    "cliente": "Bruno Nunes Araújo",
+    "data": "2021-04-12",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 854.71
+  },
+  {
+    "id": 46630,
+    "cliente": "Sandra Machado Martins",
+    "data": "2021-04-12",
+    "hora": "11:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 743.2
+  },
+  {
+    "id": 46631,
+    "cliente": "Vinícius Oliveira Barros",
+    "data": "2021-04-12",
+    "hora": "11:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1395.76
+  },
+  {
+    "id": 46632,
+    "cliente": "Marina Barros Gomes",
+    "data": "2021-04-12",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 840.18
+  },
+  {
+    "id": 46633,
+    "cliente": "Sônia Lima Ribeiro",
+    "data": "2021-04-12",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 762.03
+  },
+  {
+    "id": 46634,
+    "cliente": "Cecília Castro Moreira",
+    "data": "2021-04-12",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1197.66
+  },
+  {
+    "id": 46635,
+    "cliente": "Anderson Correia Costa",
+    "data": "2021-04-13",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 364.63
+  },
+  {
+    "id": 46636,
+    "cliente": "Renata Castro Nunes",
+    "data": "2021-04-13",
+    "hora": "09:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1196.32
+  },
+  {
+    "id": 46637,
+    "cliente": "Vitor Ribeiro Machado",
+    "data": "2021-04-13",
+    "hora": "10:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 546.4
+  },
+  {
+    "id": 46638,
+    "cliente": "Cíntia Alves Freitas",
+    "data": "2021-04-13",
+    "hora": "10:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 681.04
+  },
+  {
+    "id": 46639,
+    "cliente": "Igor Vieira Fernandes",
+    "data": "2021-04-13",
+    "hora": "10:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1050.36
+  },
+  {
+    "id": 46640,
+    "cliente": "Monique Nunes Carvalho",
+    "data": "2021-04-13",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 762.41
+  },
+  {
+    "id": 46641,
+    "cliente": "Vitor Silva Nunes",
+    "data": "2021-04-13",
+    "hora": "11:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1132.64
+  },
+  {
+    "id": 46642,
+    "cliente": "Sérgio Rocha Santos",
+    "data": "2021-04-13",
+    "hora": "11:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Agendado",
+    "valor": 197.11
+  },
+  {
+    "id": 46643,
+    "cliente": "Selma Pereira Marques",
+    "data": "2021-04-13",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 606.46
+  },
+  {
+    "id": 46644,
+    "cliente": "Lúcia Araújo Ribeiro",
+    "data": "2021-04-13",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1457.24
+  },
+  {
+    "id": 46645,
+    "cliente": "Paulo Carvalho Mendes",
+    "data": "2021-04-13",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 604.75
+  },
+  {
+    "id": 46646,
+    "cliente": "Raquel Campos Almeida",
+    "data": "2021-04-13",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 269.98
+  },
+  {
+    "id": 46647,
+    "cliente": "Lúcia Martins Moreira",
+    "data": "2021-04-14",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 849.55
+  },
+  {
+    "id": 46648,
+    "cliente": "Vinícius Pereira Oliveira",
+    "data": "2021-04-14",
+    "hora": "09:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 280.9
+  },
+  {
+    "id": 46649,
+    "cliente": "Selma Gomes Marques",
+    "data": "2021-04-14",
+    "hora": "09:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Agendado",
+    "valor": 603.35
+  },
+  {
+    "id": 46650,
+    "cliente": "Caio Teixeira Dias",
+    "data": "2021-04-14",
+    "hora": "10:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 659.5
+  },
+  {
+    "id": 46651,
+    "cliente": "Paula Dias Cardoso",
+    "data": "2021-04-14",
+    "hora": "10:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 509.4
+  },
+  {
+    "id": 46652,
+    "cliente": "Patrícia Santos Cavalcante",
+    "data": "2021-04-14",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 276.49
+  },
+  {
+    "id": 46653,
+    "cliente": "Tatiane Carvalho Marques",
+    "data": "2021-04-14",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 634.25
+  },
+  {
+    "id": 46654,
+    "cliente": "Caio Pereira Campos",
+    "data": "2021-04-14",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 323.43
+  },
+  {
+    "id": 46655,
+    "cliente": "Paulo Silva Costa",
+    "data": "2021-04-14",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 241.47
+  },
+  {
+    "id": 46656,
+    "cliente": "Selma Teixeira Gomes",
+    "data": "2021-04-14",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 240.55
+  },
+  {
+    "id": 46657,
+    "cliente": "Ana Moura Ribeiro",
+    "data": "2021-04-15",
+    "hora": "09:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 306.89
+  },
+  {
+    "id": 46658,
+    "cliente": "Gabriel Correia Lima",
+    "data": "2021-04-15",
+    "hora": "09:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 305.56
+  },
+  {
+    "id": 46659,
+    "cliente": "Paulo Santos Barros",
+    "data": "2021-04-15",
+    "hora": "09:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 727.71
+  },
+  {
+    "id": 46660,
+    "cliente": "Vitor Araújo Santos",
+    "data": "2021-04-15",
+    "hora": "10:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 311.49
+  },
+  {
+    "id": 46661,
+    "cliente": "Solange Pereira Rocha",
+    "data": "2021-04-15",
+    "hora": "10:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 983.61
+  },
+  {
+    "id": 46662,
+    "cliente": "Cecília Nunes Oliveira",
+    "data": "2021-04-15",
+    "hora": "10:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 608.57
+  },
+  {
+    "id": 46663,
+    "cliente": "Raquel Barros Ribeiro",
+    "data": "2021-04-15",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 476.75
+  },
+  {
+    "id": 46664,
+    "cliente": "Tereza Nascimento Mendes",
+    "data": "2021-04-15",
+    "hora": "11:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 1422.88
+  },
+  {
+    "id": 46665,
+    "cliente": "João Cardoso Reis",
+    "data": "2021-04-15",
+    "hora": "11:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Administrativo",
+    "status": "Agendado",
+    "valor": 243.96
+  },
+  {
+    "id": 46666,
+    "cliente": "André Vieira Ribeiro",
+    "data": "2021-04-16",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Agendado",
+    "valor": 633.6
+  },
+  {
+    "id": 46667,
+    "cliente": "Fábio Monteiro Araújo",
+    "data": "2021-04-16",
+    "hora": "10:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Cancelado",
+    "valor": 708.76
+  },
+  {
+    "id": 46668,
+    "cliente": "Vitor Silva Machado",
+    "data": "2021-04-16",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Consumidor",
+    "status": "Cancelado",
+    "valor": 632.97
+  },
+  {
+    "id": 46669,
+    "cliente": "Igor Almeida Rodrigues",
+    "data": "2021-04-16",
+    "hora": "11:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 1025.8
+  },
+  {
+    "id": 46670,
+    "cliente": "Wagner Gomes Ribeiro",
+    "data": "2021-04-16",
+    "hora": "11:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 1315.32
+  },
+  {
+    "id": 46671,
+    "cliente": "Diego Castro Alves",
+    "data": "2021-04-16",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 374.28
+  },
+  {
+    "id": 46672,
+    "cliente": "Igor Araújo Campos",
+    "data": "2021-04-16",
+    "hora": "14:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 311.6
+  },
+  {
+    "id": 46673,
+    "cliente": "Bruno Lima Marques",
+    "data": "2021-04-16",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 361.07
+  },
+  {
+    "id": 46674,
+    "cliente": "Larissa Oliveira Mendes",
+    "data": "2021-04-16",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 1173.59
+  },
+  {
+    "id": 46675,
+    "cliente": "Lucas Barbosa Gomes",
+    "data": "2021-04-16",
+    "hora": "14:20",
+    "advogado": "Raphaela Silva Freitas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 447.58
+  },
+  {
+    "id": 46676,
+    "cliente": "Gabriel Dias Reis",
+    "data": "2021-04-16",
+    "hora": "14:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Família",
+    "status": "Agendado",
+    "valor": 427.55
+  },
+  {
+    "id": 46677,
+    "cliente": "Renata Fernandes Dias",
+    "data": "2021-04-16",
+    "hora": "14:30",
+    "advogado": "Soraia Cristina Sombra De Oliveira",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 565.58
+  },
+  {
+    "id": 46678,
+    "cliente": "Viviane Rocha Alves",
+    "data": "2021-04-16",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 613.41
+  },
+  {
+    "id": 46679,
+    "cliente": "Carla Teixeira Martins",
+    "data": "2021-04-16",
+    "hora": "14:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 582.18
+  },
+  {
+    "id": 46680,
+    "cliente": "Vinícius Martins Souza",
+    "data": "2021-04-16",
+    "hora": "15:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 395.02
+  },
+  {
+    "id": 46681,
+    "cliente": "Juliana Alves Barbosa",
+    "data": "2021-04-16",
+    "hora": "15:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 886.8
+  },
+  {
+    "id": 46682,
+    "cliente": "Cíntia Freitas Souza",
+    "data": "2021-04-16",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 419.64
+  },
+  {
+    "id": 46683,
+    "cliente": "Igor Oliveira Rodrigues",
+    "data": "2021-04-16",
+    "hora": "15:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 750.5
+  },
+  {
+    "id": 46684,
+    "cliente": "Júlio Nunes Vieira",
+    "data": "2021-04-16",
+    "hora": "15:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 430.57
+  },
+  {
+    "id": 46685,
+    "cliente": "Lucas Castro Silva",
+    "data": "2021-04-16",
+    "hora": "15:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1124.23
+  },
+  {
+    "id": 46686,
+    "cliente": "Leonardo Pinto Castro",
+    "data": "2021-04-16",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 563.69
+  },
+  {
+    "id": 46687,
+    "cliente": "Adriana Almeida Mendes",
+    "data": "2021-04-16",
+    "hora": "16:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 691.42
+  },
+  {
+    "id": 46688,
+    "cliente": "Hugo Machado Nascimento",
+    "data": "2021-04-16",
+    "hora": "16:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 610.19
+  },
+  {
+    "id": 46689,
+    "cliente": "Bianca Reis Tavares",
+    "data": "2021-04-16",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 250.39
+  },
+  {
+    "id": 46690,
+    "cliente": "Cláudia Gomes Castro",
+    "data": "2021-04-16",
+    "hora": "16:20",
+    "advogado": "Raphaela Silva Freitas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 491.69
+  },
+  {
+    "id": 46691,
+    "cliente": "Rosana Campos Gomes",
+    "data": "2021-04-16",
+    "hora": "16:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1451.8
+  },
+  {
+    "id": 46692,
+    "cliente": "Eduardo Costa Monteiro",
+    "data": "2021-04-16",
+    "hora": "16:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 702.23
+  },
+  {
+    "id": 46693,
+    "cliente": "Letícia Mendes Martins",
+    "data": "2021-04-19",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 284.66
+  },
+  {
+    "id": 46694,
+    "cliente": "Karla Reis Pereira",
+    "data": "2021-04-19",
+    "hora": "09:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 990.81
+  },
+  {
+    "id": 46695,
+    "cliente": "Marcelo Correia Cavalcante",
+    "data": "2021-04-19",
+    "hora": "09:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 255.27
+  },
+  {
+    "id": 46696,
+    "cliente": "Felipe Castro Martins",
+    "data": "2021-04-19",
+    "hora": "09:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 742.06
+  },
+  {
+    "id": 46697,
+    "cliente": "Fernanda Machado Rocha",
+    "data": "2021-04-19",
+    "hora": "10:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 223.34
+  },
+  {
+    "id": 46698,
+    "cliente": "Cesar Lopes Machado",
+    "data": "2021-04-19",
+    "hora": "10:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Agendado",
+    "valor": 824.0
+  },
+  {
+    "id": 46699,
+    "cliente": "Yara Vieira Castro",
+    "data": "2021-04-19",
+    "hora": "10:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 922.91
+  },
+  {
+    "id": 46700,
+    "cliente": "Karla Campos Ribeiro",
+    "data": "2021-04-19",
+    "hora": "10:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 457.98
+  },
+  {
+    "id": 46701,
+    "cliente": "Raquel Correia Rocha",
+    "data": "2021-04-19",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 521.44
+  },
+  {
+    "id": 46702,
+    "cliente": "Sandra Freitas Barros",
+    "data": "2021-04-19",
+    "hora": "11:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 232.96
+  },
+  {
+    "id": 46703,
+    "cliente": "Marcelo Lima Gomes",
+    "data": "2021-04-19",
+    "hora": "11:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 765.48
+  },
+  {
+    "id": 46704,
+    "cliente": "Nelson Santos Gomes",
+    "data": "2021-04-19",
+    "hora": "11:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 827.35
+  },
+  {
+    "id": 46705,
+    "cliente": "Maria Tavares Moura",
+    "data": "2021-04-19",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 658.34
+  },
+  {
+    "id": 46706,
+    "cliente": "Marcelo Dias Marques",
+    "data": "2021-04-19",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 702.44
+  },
+  {
+    "id": 46707,
+    "cliente": "Débora Correia Martins",
+    "data": "2021-04-19",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 619.41
+  },
+  {
+    "id": 46708,
+    "cliente": "Alex Araújo Cardoso",
+    "data": "2021-04-19",
+    "hora": "14:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Administrativo",
+    "status": "Cancelado",
+    "valor": 744.16
+  },
+  {
+    "id": 46709,
+    "cliente": "Henrique Tavares Souza",
+    "data": "2021-04-19",
+    "hora": "15:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1073.51
+  },
+  {
+    "id": 46710,
+    "cliente": "Rodrigo Santos Ribeiro",
+    "data": "2021-04-19",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 560.5
+  },
+  {
+    "id": 46711,
+    "cliente": "Elaine Alves Dias",
+    "data": "2021-04-19",
+    "hora": "15:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 268.41
+  },
+  {
+    "id": 46712,
+    "cliente": "Paulo Santos Barbosa",
+    "data": "2021-04-19",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1159.42
+  },
+  {
+    "id": 46713,
+    "cliente": "Lucas Souza Rocha",
+    "data": "2021-04-19",
+    "hora": "16:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 394.76
+  },
+  {
+    "id": 46714,
+    "cliente": "Larissa Teixeira Almeida",
+    "data": "2021-04-19",
+    "hora": "16:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Consumidor",
+    "status": "Cancelado",
+    "valor": 290.93
+  },
+  {
+    "id": 46715,
+    "cliente": "Fábio Araújo Nunes",
+    "data": "2021-04-19",
+    "hora": "16:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 280.17
+  },
+  {
+    "id": 46716,
+    "cliente": "Renata Mendes Rodrigues",
+    "data": "2021-04-19",
+    "hora": "16:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 990.96
+  },
+  {
+    "id": 46717,
+    "cliente": "Elaine Cavalcante Carvalho",
+    "data": "2021-04-20",
+    "hora": "09:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 845.88
+  },
+  {
+    "id": 46718,
+    "cliente": "Felipe Mendes Nunes",
+    "data": "2021-04-20",
+    "hora": "09:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 674.45
+  },
+  {
+    "id": 46719,
+    "cliente": "Lucas Barbosa Marques",
+    "data": "2021-04-20",
+    "hora": "09:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 907.15
+  },
+  {
+    "id": 46720,
+    "cliente": "Wagner Silva Dias",
+    "data": "2021-04-20",
+    "hora": "10:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 970.59
+  },
+  {
+    "id": 46721,
+    "cliente": "Sônia Lima Castro",
+    "data": "2021-04-20",
+    "hora": "10:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 867.93
+  },
+  {
+    "id": 46722,
+    "cliente": "Yara Marques Teixeira",
+    "data": "2021-04-20",
+    "hora": "10:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1010.97
+  },
+  {
+    "id": 46723,
+    "cliente": "Roberto Rocha Costa",
+    "data": "2021-04-20",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 962.95
+  },
+  {
+    "id": 46724,
+    "cliente": "Marina Reis Moura",
+    "data": "2021-04-20",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 558.76
+  },
+  {
+    "id": 46725,
+    "cliente": "Selma Gomes Barbosa",
+    "data": "2021-04-20",
+    "hora": "11:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 910.24
+  },
+  {
+    "id": 46726,
+    "cliente": "Otávio Machado Silva",
+    "data": "2021-04-20",
+    "hora": "11:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 589.63
+  },
+  {
+    "id": 46727,
+    "cliente": "Viviane Correia Machado",
+    "data": "2021-04-20",
+    "hora": "11:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 734.43
+  },
+  {
+    "id": 46728,
+    "cliente": "Selma Campos Souza",
+    "data": "2021-04-20",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 907.2
+  },
+  {
+    "id": 46729,
+    "cliente": "Sérgio Moreira Pinto",
+    "data": "2021-04-20",
+    "hora": "14:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 810.6
+  },
+  {
+    "id": 46730,
+    "cliente": "Lúcia Freitas Barbosa",
+    "data": "2021-04-20",
+    "hora": "14:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 375.98
+  },
+  {
+    "id": 46731,
+    "cliente": "Marcos Carvalho Barros",
+    "data": "2021-04-20",
+    "hora": "14:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 974.08
+  },
+  {
+    "id": 46732,
+    "cliente": "Rodrigo Carvalho Gomes",
+    "data": "2021-04-20",
+    "hora": "14:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 692.19
+  },
+  {
+    "id": 46733,
+    "cliente": "Vitor Nunes Monteiro",
+    "data": "2021-04-20",
+    "hora": "14:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 377.75
+  },
+  {
+    "id": 46734,
+    "cliente": "Cristina Fernandes Mendes",
+    "data": "2021-04-20",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 510.6
+  },
+  {
+    "id": 46735,
+    "cliente": "Fernanda Machado Monteiro",
+    "data": "2021-04-20",
+    "hora": "14:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 807.92
+  },
+  {
+    "id": 46736,
+    "cliente": "Selma Rodrigues Silva",
+    "data": "2021-04-20",
+    "hora": "15:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 828.56
+  },
+  {
+    "id": 46737,
+    "cliente": "Rodrigo Santos Ribeiro",
+    "data": "2021-04-20",
+    "hora": "15:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 602.16
+  },
+  {
+    "id": 46738,
+    "cliente": "Alex Correia Pereira",
+    "data": "2021-04-20",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 482.07
+  },
+  {
+    "id": 46739,
+    "cliente": "Marina Mendes Costa",
+    "data": "2021-04-20",
+    "hora": "15:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 658.67
+  },
+  {
+    "id": 46740,
+    "cliente": "Daniel Nunes Reis",
+    "data": "2021-04-20",
+    "hora": "15:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 677.99
+  },
+  {
+    "id": 46741,
+    "cliente": "Rosana Mendes Moreira",
+    "data": "2021-04-20",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 572.62
+  },
+  {
+    "id": 46742,
+    "cliente": "Yara Rodrigues Gomes",
+    "data": "2021-04-20",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 256.83
+  },
+  {
+    "id": 46743,
+    "cliente": "Letícia Fernandes Machado",
+    "data": "2021-04-20",
+    "hora": "16:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 677.98
+  },
+  {
+    "id": 46744,
+    "cliente": "Solange Teixeira Monteiro",
+    "data": "2021-04-20",
+    "hora": "16:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 518.58
+  },
+  {
+    "id": 46745,
+    "cliente": "Sônia Pereira Martins",
+    "data": "2021-04-20",
+    "hora": "16:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 493.78
+  },
+  {
+    "id": 46746,
+    "cliente": "Leonardo Castro Almeida",
+    "data": "2021-04-20",
+    "hora": "16:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1390.09
+  },
+  {
+    "id": 46747,
+    "cliente": "Vanessa Pereira Santos",
+    "data": "2021-04-20",
+    "hora": "16:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 961.51
+  },
+  {
+    "id": 46748,
+    "cliente": "Marina Monteiro Campos",
+    "data": "2021-04-21",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 783.01
+  },
+  {
+    "id": 46749,
+    "cliente": "Sandra Vieira Marques",
+    "data": "2021-04-21",
+    "hora": "15:20",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 1367.31
+  },
+  {
+    "id": 46750,
+    "cliente": "Roberto Nunes Ribeiro",
+    "data": "2021-04-22",
+    "hora": "09:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 890.58
+  },
+  {
+    "id": 46751,
+    "cliente": "Antônio Moreira Souza",
+    "data": "2021-04-22",
+    "hora": "09:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 361.71
+  },
+  {
+    "id": 46752,
+    "cliente": "Lucas Fernandes Teixeira",
+    "data": "2021-04-22",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 633.79
+  },
+  {
+    "id": 46753,
+    "cliente": "Cecília Castro Correia",
+    "data": "2021-04-22",
+    "hora": "09:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 445.01
+  },
+  {
+    "id": 46754,
+    "cliente": "Roberto Rodrigues Araújo",
+    "data": "2021-04-22",
+    "hora": "09:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 523.81
+  },
+  {
+    "id": 46755,
+    "cliente": "Alex Machado Oliveira",
+    "data": "2021-04-22",
+    "hora": "09:40",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 360.13
+  },
+  {
+    "id": 46756,
+    "cliente": "Alex Vieira Silva",
+    "data": "2021-04-22",
+    "hora": "10:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 489.27
+  },
+  {
+    "id": 46757,
+    "cliente": "Tatiane Lopes Pinto",
+    "data": "2021-04-22",
+    "hora": "10:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 509.43
+  },
+  {
+    "id": 46758,
+    "cliente": "Fernanda Gomes Alves",
+    "data": "2021-04-22",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 825.74
+  },
+  {
+    "id": 46759,
+    "cliente": "Selma Almeida Souza",
+    "data": "2021-04-22",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 343.58
+  },
+  {
+    "id": 46760,
+    "cliente": "Renata Mendes Machado",
+    "data": "2021-04-22",
+    "hora": "11:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 463.47
+  },
+  {
+    "id": 46761,
+    "cliente": "Aline Cardoso Almeida",
+    "data": "2021-04-22",
+    "hora": "11:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 852.86
+  },
+  {
+    "id": 46762,
+    "cliente": "Hugo Vieira Alves",
+    "data": "2021-04-22",
+    "hora": "11:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 866.66
+  },
+  {
+    "id": 46763,
+    "cliente": "Sônia Machado Lima",
+    "data": "2021-04-22",
+    "hora": "11:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 732.83
+  },
+  {
+    "id": 46764,
+    "cliente": "Thiago Pereira Alves",
+    "data": "2021-04-22",
+    "hora": "11:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 504.91
+  },
+  {
+    "id": 46765,
+    "cliente": "Monique Alves Silva",
+    "data": "2021-04-22",
+    "hora": "14:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Agendado",
+    "valor": 605.95
+  },
+  {
+    "id": 46766,
+    "cliente": "Selma Lima Campos",
+    "data": "2021-04-22",
+    "hora": "14:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 962.3
+  },
+  {
+    "id": 46767,
+    "cliente": "Paulo Moura Cardoso",
+    "data": "2021-04-22",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 689.43
+  },
+  {
+    "id": 46768,
+    "cliente": "Letícia Tavares Moura",
+    "data": "2021-04-22",
+    "hora": "14:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 291.46
+  },
+  {
+    "id": 46769,
+    "cliente": "Karla Moura Lima",
+    "data": "2021-04-22",
+    "hora": "14:30",
+    "advogado": "Larissa Cristina Amaral",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 902.75
+  },
+  {
+    "id": 46770,
+    "cliente": "Henrique Freitas Rodrigues",
+    "data": "2021-04-22",
+    "hora": "15:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 439.27
+  },
+  {
+    "id": 46771,
+    "cliente": "Sônia Silva Lima",
+    "data": "2021-04-22",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 485.23
+  },
+  {
+    "id": 46772,
+    "cliente": "Karla Ribeiro Freitas",
+    "data": "2021-04-22",
+    "hora": "15:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 256.22
+  },
+  {
+    "id": 46773,
+    "cliente": "Simone Marques Moura",
+    "data": "2021-04-22",
+    "hora": "16:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 732.46
+  },
+  {
+    "id": 46774,
+    "cliente": "Selma Marques Oliveira",
+    "data": "2021-04-22",
+    "hora": "16:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 679.08
+  },
+  {
+    "id": 46775,
+    "cliente": "Cláudia Martins Costa",
+    "data": "2021-04-23",
+    "hora": "09:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1060.5
+  },
+  {
+    "id": 46776,
+    "cliente": "Patrícia Campos Araújo",
+    "data": "2021-04-23",
+    "hora": "09:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 232.19
+  },
+  {
+    "id": 46777,
+    "cliente": "Rafael Monteiro Barbosa",
+    "data": "2021-04-23",
+    "hora": "10:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 754.61
+  },
+  {
+    "id": 46778,
+    "cliente": "Marina Fernandes Araújo",
+    "data": "2021-04-23",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 613.42
+  },
+  {
+    "id": 46779,
+    "cliente": "Letícia Correia Moreira",
+    "data": "2021-04-23",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 491.28
+  },
+  {
+    "id": 46780,
+    "cliente": "Mariana Silva Cardoso",
+    "data": "2021-04-23",
+    "hora": "14:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 236.89
+  },
+  {
+    "id": 46781,
+    "cliente": "Rosana Barbosa Moreira",
+    "data": "2021-04-23",
+    "hora": "14:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 905.8
+  },
+  {
+    "id": 46782,
+    "cliente": "Sônia Mendes Carvalho",
+    "data": "2021-04-23",
+    "hora": "14:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 263.99
+  },
+  {
+    "id": 46783,
+    "cliente": "Elaine Tavares Barbosa",
+    "data": "2021-04-23",
+    "hora": "14:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 654.28
+  },
+  {
+    "id": 46784,
+    "cliente": "Tereza Alves Silva",
+    "data": "2021-04-23",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1193.6
+  },
+  {
+    "id": 46785,
+    "cliente": "Fernanda Nunes Correia",
+    "data": "2021-04-23",
+    "hora": "14:40",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 831.81
+  },
+  {
+    "id": 46786,
+    "cliente": "Vinícius Nunes Barbosa",
+    "data": "2021-04-23",
+    "hora": "15:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 488.1
+  },
+  {
+    "id": 46787,
+    "cliente": "Thiago Rodrigues Oliveira",
+    "data": "2021-04-23",
+    "hora": "15:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 800.6
+  },
+  {
+    "id": 46788,
+    "cliente": "Larissa Costa Monteiro",
+    "data": "2021-04-23",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 440.76
+  },
+  {
+    "id": 46789,
+    "cliente": "Paulo Pinto Lopes",
+    "data": "2021-04-23",
+    "hora": "15:20",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 497.45
+  },
+  {
+    "id": 46790,
+    "cliente": "Douglas Monteiro Freitas",
+    "data": "2021-04-23",
+    "hora": "15:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 306.47
+  },
+  {
+    "id": 46791,
+    "cliente": "Débora Cavalcante Machado",
+    "data": "2021-04-23",
+    "hora": "15:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 263.22
+  },
+  {
+    "id": 46792,
+    "cliente": "Cíntia Almeida Cardoso",
+    "data": "2021-04-23",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 499.05
+  },
+  {
+    "id": 46793,
+    "cliente": "Elaine Pinto Rodrigues",
+    "data": "2021-04-23",
+    "hora": "16:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 633.68
+  },
+  {
+    "id": 46794,
+    "cliente": "Gabriel Barros Reis",
+    "data": "2021-04-23",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Cancelado",
+    "valor": 524.99
+  },
+  {
+    "id": 46795,
+    "cliente": "Beatriz Dias Almeida",
+    "data": "2021-04-23",
+    "hora": "16:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 539.15
+  },
+  {
+    "id": 46796,
+    "cliente": "Edson Almeida Rodrigues",
+    "data": "2021-04-23",
+    "hora": "16:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 619.21
+  },
+  {
+    "id": 46797,
+    "cliente": "Fábio Marques Dias",
+    "data": "2021-04-26",
+    "hora": "09:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 819.79
+  },
+  {
+    "id": 46798,
+    "cliente": "Patrícia Correia Reis",
+    "data": "2021-04-26",
+    "hora": "09:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 339.26
+  },
+  {
+    "id": 46799,
+    "cliente": "Fábio Gomes Campos",
+    "data": "2021-04-26",
+    "hora": "10:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 735.22
+  },
+  {
+    "id": 46800,
+    "cliente": "Fábio Marques Barbosa",
+    "data": "2021-04-26",
+    "hora": "10:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1169.8
+  },
+  {
+    "id": 46801,
+    "cliente": "Sônia Costa Gomes",
+    "data": "2021-04-26",
+    "hora": "10:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 214.95
+  },
+  {
+    "id": 46802,
+    "cliente": "Simone Rocha Nascimento",
+    "data": "2021-04-26",
+    "hora": "10:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 776.5
+  },
+  {
+    "id": 46803,
+    "cliente": "Henrique Gomes Martins",
+    "data": "2021-04-26",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1105.5
+  },
+  {
+    "id": 46804,
+    "cliente": "Ana Alves Lima",
+    "data": "2021-04-26",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 431.91
+  },
+  {
+    "id": 46805,
+    "cliente": "Pedro Nascimento Silva",
+    "data": "2021-04-26",
+    "hora": "11:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 809.41
+  },
+  {
+    "id": 46806,
+    "cliente": "Maria Fernandes Ribeiro",
+    "data": "2021-04-26",
+    "hora": "11:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 357.97
+  },
+  {
+    "id": 46807,
+    "cliente": "Juliana Teixeira Campos",
+    "data": "2021-04-26",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 331.79
+  },
+  {
+    "id": 46808,
+    "cliente": "Monique Martins Reis",
+    "data": "2021-04-26",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1073.63
+  },
+  {
+    "id": 46809,
+    "cliente": "Raquel Mendes Cardoso",
+    "data": "2021-04-26",
+    "hora": "14:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Administrativo",
+    "status": "Cancelado",
+    "valor": 487.39
+  },
+  {
+    "id": 46810,
+    "cliente": "Alex Castro Rodrigues",
+    "data": "2021-04-26",
+    "hora": "14:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 388.19
+  },
+  {
+    "id": 46811,
+    "cliente": "Camila Barros Nunes",
+    "data": "2021-04-26",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 843.1
+  },
+  {
+    "id": 46812,
+    "cliente": "Cecília Machado Barros",
+    "data": "2021-04-26",
+    "hora": "15:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 530.15
+  },
+  {
+    "id": 46813,
+    "cliente": "Monique Nunes Castro",
+    "data": "2021-04-26",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 741.03
+  },
+  {
+    "id": 46814,
+    "cliente": "Lúcia Gomes Castro",
+    "data": "2021-04-26",
+    "hora": "15:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 706.72
+  },
+  {
+    "id": 46815,
+    "cliente": "Sônia Cavalcante Dias",
+    "data": "2021-04-26",
+    "hora": "15:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 418.77
+  },
+  {
+    "id": 46816,
+    "cliente": "Mariana Pinto Lima",
+    "data": "2021-04-26",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 263.86
+  },
+  {
+    "id": 46817,
+    "cliente": "Camila Costa Castro",
+    "data": "2021-04-26",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1021.18
+  },
+  {
+    "id": 46818,
+    "cliente": "Gabriel Santos Moreira",
+    "data": "2021-04-26",
+    "hora": "16:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 602.01
+  },
+  {
+    "id": 46819,
+    "cliente": "Viviane Barbosa Castro",
+    "data": "2021-04-26",
+    "hora": "16:30",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 546.83
+  },
+  {
+    "id": 46820,
+    "cliente": "Felipe Tavares Vieira",
+    "data": "2021-04-26",
+    "hora": "16:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 463.03
+  },
+  {
+    "id": 46821,
+    "cliente": "Felipe Barbosa Machado",
+    "data": "2021-04-26",
+    "hora": "16:40",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 464.85
+  },
+  {
+    "id": 46822,
+    "cliente": "Paula Machado Reis",
+    "data": "2021-04-27",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 218.38
+  },
+  {
+    "id": 46823,
+    "cliente": "Sandra Souza Fernandes",
+    "data": "2021-04-27",
+    "hora": "09:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1125.46
+  },
+  {
+    "id": 46824,
+    "cliente": "Daniela Silva Fernandes",
+    "data": "2021-04-27",
+    "hora": "09:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 370.43
+  },
+  {
+    "id": 46825,
+    "cliente": "Vanessa Souza Costa",
+    "data": "2021-04-27",
+    "hora": "09:30",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 844.37
+  },
+  {
+    "id": 46826,
+    "cliente": "Renata Pinto Mendes",
+    "data": "2021-04-27",
+    "hora": "10:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 597.32
+  },
+  {
+    "id": 46827,
+    "cliente": "Camila Santos Lima",
+    "data": "2021-04-27",
+    "hora": "10:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 890.27
+  },
+  {
+    "id": 46828,
+    "cliente": "Sandra Campos Castro",
+    "data": "2021-04-27",
+    "hora": "10:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 627.8
+  },
+  {
+    "id": 46829,
+    "cliente": "Anderson Almeida Barbosa",
+    "data": "2021-04-27",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1114.18
+  },
+  {
+    "id": 46830,
+    "cliente": "Selma Lopes Mendes",
+    "data": "2021-04-27",
+    "hora": "11:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 819.36
+  },
+  {
+    "id": 46831,
+    "cliente": "Ana Gomes Mendes",
+    "data": "2021-04-27",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Agendado",
+    "valor": 467.09
+  },
+  {
+    "id": 46832,
+    "cliente": "Marcos Silva Correia",
+    "data": "2021-04-27",
+    "hora": "14:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 535.16
+  },
+  {
+    "id": 46833,
+    "cliente": "Vinícius Vieira Machado",
+    "data": "2021-04-27",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 304.06
+  },
+  {
+    "id": 46834,
+    "cliente": "Lucas Castro Souza",
+    "data": "2021-04-27",
+    "hora": "14:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 675.67
+  },
+  {
+    "id": 46835,
+    "cliente": "Paula Tavares Cavalcante",
+    "data": "2021-04-27",
+    "hora": "14:30",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Previdenciário",
+    "status": "Cancelado",
+    "valor": 483.52
+  },
+  {
+    "id": 46836,
+    "cliente": "Roberto Araújo Reis",
+    "data": "2021-04-27",
+    "hora": "14:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 734.22
+  },
+  {
+    "id": 46837,
+    "cliente": "Júlio Rodrigues Rocha",
+    "data": "2021-04-27",
+    "hora": "14:40",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Cancelado",
+    "valor": 477.04
+  },
+  {
+    "id": 46838,
+    "cliente": "Sérgio Freitas Martins",
+    "data": "2021-04-27",
+    "hora": "14:40",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 734.96
+  },
+  {
+    "id": 46839,
+    "cliente": "Aline Lopes Vieira",
+    "data": "2021-04-27",
+    "hora": "15:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 583.54
+  },
+  {
+    "id": 46840,
+    "cliente": "Vanessa Rocha Rodrigues",
+    "data": "2021-04-27",
+    "hora": "15:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 822.28
+  },
+  {
+    "id": 46841,
+    "cliente": "Bruno Fernandes Correia",
+    "data": "2021-04-27",
+    "hora": "15:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Agendado",
+    "valor": 586.68
+  },
+  {
+    "id": 46842,
+    "cliente": "Marina Reis Barros",
+    "data": "2021-04-27",
+    "hora": "15:10",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 695.48
+  },
+  {
+    "id": 46843,
+    "cliente": "Beatriz Alves Moreira",
+    "data": "2021-04-27",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 688.66
+  },
+  {
+    "id": 46844,
+    "cliente": "Carla Santos Pinto",
+    "data": "2021-04-27",
+    "hora": "15:20",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Família",
+    "status": "Cancelado",
+    "valor": 898.19
+  },
+  {
+    "id": 46845,
+    "cliente": "Diego Reis Nunes",
+    "data": "2021-04-27",
+    "hora": "15:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 965.18
+  },
+  {
+    "id": 46846,
+    "cliente": "Lucas Campos Tavares",
+    "data": "2021-04-27",
+    "hora": "15:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 532.94
+  },
+  {
+    "id": 46847,
+    "cliente": "Gustavo Santos Campos",
+    "data": "2021-04-27",
+    "hora": "15:55",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Agendado",
+    "valor": 986.79
+  },
+  {
+    "id": 46848,
+    "cliente": "Camila Vieira Fernandes",
+    "data": "2021-04-27",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 667.45
+  },
+  {
+    "id": 46849,
+    "cliente": "Raquel Reis Araújo",
+    "data": "2021-04-27",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 618.05
+  },
+  {
+    "id": 46850,
+    "cliente": "Wagner Nunes Santos",
+    "data": "2021-04-27",
+    "hora": "16:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Previdenciário",
+    "status": "Cancelado",
+    "valor": 266.15
+  },
+  {
+    "id": 46851,
+    "cliente": "Marcelo Monteiro Ribeiro",
+    "data": "2021-04-27",
+    "hora": "16:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 834.44
+  },
+  {
+    "id": 46852,
+    "cliente": "Gustavo Freitas Costa",
+    "data": "2021-04-27",
+    "hora": "16:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 444.87
+  },
+  {
+    "id": 46853,
+    "cliente": "Tereza Nascimento Nunes",
+    "data": "2021-04-27",
+    "hora": "16:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 591.25
+  },
+  {
+    "id": 46854,
+    "cliente": "Simone Nascimento Lopes",
+    "data": "2021-04-27",
+    "hora": "16:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Cancelado",
+    "valor": 453.28
+  },
+  {
+    "id": 46855,
+    "cliente": "Cristina Mendes Fernandes",
+    "data": "2021-04-27",
+    "hora": "16:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 432.4
+  },
+  {
+    "id": 46856,
+    "cliente": "Thiago Lima Pereira",
+    "data": "2021-04-28",
+    "hora": "09:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 732.31
+  },
+  {
+    "id": 46857,
+    "cliente": "Paulo Lopes Oliveira",
+    "data": "2021-04-28",
+    "hora": "09:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 374.5
+  },
+  {
+    "id": 46858,
+    "cliente": "Elaine Lima Araújo",
+    "data": "2021-04-28",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 843.5
+  },
+  {
+    "id": 46859,
+    "cliente": "Eduardo Campos Oliveira",
+    "data": "2021-04-28",
+    "hora": "09:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 585.04
+  },
+  {
+    "id": 46860,
+    "cliente": "Rosana Reis Monteiro",
+    "data": "2021-04-28",
+    "hora": "09:30",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Família",
+    "status": "Cancelado",
+    "valor": 429.38
+  },
+  {
+    "id": 46861,
+    "cliente": "Karla Carvalho Pinto",
+    "data": "2021-04-28",
+    "hora": "09:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 508.42
+  },
+  {
+    "id": 46862,
+    "cliente": "Cláudia Moura Vieira",
+    "data": "2021-04-28",
+    "hora": "09:55",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 539.64
+  },
+  {
+    "id": 46863,
+    "cliente": "Daniel Nascimento Ribeiro",
+    "data": "2021-04-28",
+    "hora": "10:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 602.65
+  },
+  {
+    "id": 46864,
+    "cliente": "Felipe Lopes Almeida",
+    "data": "2021-04-28",
+    "hora": "10:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 509.15
+  },
+  {
+    "id": 46865,
+    "cliente": "Anderson Lima Castro",
+    "data": "2021-04-28",
+    "hora": "10:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1025.87
+  },
+  {
+    "id": 46866,
+    "cliente": "Daniela Souza Dias",
+    "data": "2021-04-28",
+    "hora": "10:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 473.99
+  },
+  {
+    "id": 46867,
+    "cliente": "Camila Pinto Martins",
+    "data": "2021-04-28",
+    "hora": "10:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 1047.22
+  },
+  {
+    "id": 46868,
+    "cliente": "Simone Lima Nascimento",
+    "data": "2021-04-28",
+    "hora": "10:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 698.83
+  },
+  {
+    "id": 46869,
+    "cliente": "Thiago Teixeira Campos",
+    "data": "2021-04-28",
+    "hora": "10:50",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 493.13
+  },
+  {
+    "id": 46870,
+    "cliente": "Gustavo Machado Nunes",
+    "data": "2021-04-28",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 645.72
+  },
+  {
+    "id": 46871,
+    "cliente": "Beatriz Almeida Santos",
+    "data": "2021-04-28",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 841.67
+  },
+  {
+    "id": 46872,
+    "cliente": "Juliana Almeida Correia",
+    "data": "2021-04-28",
+    "hora": "11:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 990.06
+  },
+  {
+    "id": 46873,
+    "cliente": "Vanessa Monteiro Castro",
+    "data": "2021-04-28",
+    "hora": "11:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 792.13
+  },
+  {
+    "id": 46874,
+    "cliente": "Rodrigo Costa Lopes",
+    "data": "2021-04-28",
+    "hora": "11:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 515.64
+  },
+  {
+    "id": 46875,
+    "cliente": "Monique Vieira Machado",
+    "data": "2021-04-28",
+    "hora": "11:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 291.36
+  },
+  {
+    "id": 46876,
+    "cliente": "Marcelo Pinto Ribeiro",
+    "data": "2021-04-28",
+    "hora": "11:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 300.67
+  },
+  {
+    "id": 46877,
+    "cliente": "Letícia Rodrigues Moreira",
+    "data": "2021-04-28",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 283.25
+  },
+  {
+    "id": 46878,
+    "cliente": "Paulo Freitas Fernandes",
+    "data": "2021-04-28",
+    "hora": "14:00",
+    "advogado": "Guilherme Henrique Orrico Da Silva",
+    "areaJuridica": "Família",
+    "status": "Cancelado",
+    "valor": 985.61
+  },
+  {
+    "id": 46879,
+    "cliente": "Douglas Fernandes Nascimento",
+    "data": "2021-04-28",
+    "hora": "14:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 684.8
+  },
+  {
+    "id": 46880,
+    "cliente": "Hugo Carvalho Oliveira",
+    "data": "2021-04-28",
+    "hora": "14:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Cancelado",
+    "valor": 320.54
+  },
+  {
+    "id": 46881,
+    "cliente": "Tereza Marques Teixeira",
+    "data": "2021-04-28",
+    "hora": "14:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 431.55
+  },
+  {
+    "id": 46882,
+    "cliente": "Murilo Santos Freitas",
+    "data": "2021-04-28",
+    "hora": "14:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 665.1
+  },
+  {
+    "id": 46883,
+    "cliente": "Alex Campos Moura",
+    "data": "2021-04-28",
+    "hora": "15:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 907.47
+  },
+  {
+    "id": 46884,
+    "cliente": "Fábio Lopes Alves",
+    "data": "2021-04-28",
+    "hora": "15:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 309.2
+  },
+  {
+    "id": 46885,
+    "cliente": "Daniel Fernandes Marques",
+    "data": "2021-04-28",
+    "hora": "16:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 561.52
+  },
+  {
+    "id": 46886,
+    "cliente": "Hugo Mendes Campos",
+    "data": "2021-04-29",
+    "hora": "09:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 682.84
+  },
+  {
+    "id": 46887,
+    "cliente": "Daniela Campos Oliveira",
+    "data": "2021-04-29",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 630.4
+  },
+  {
+    "id": 46888,
+    "cliente": "Júlio Alves Santos",
+    "data": "2021-04-29",
+    "hora": "09:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 595.15
+  },
+  {
+    "id": 46889,
+    "cliente": "Renata Souza Lima",
+    "data": "2021-04-29",
+    "hora": "09:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 578.63
+  },
+  {
+    "id": 46890,
+    "cliente": "Larissa Pereira Rocha",
+    "data": "2021-04-29",
+    "hora": "09:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 537.14
+  },
+  {
+    "id": 46891,
+    "cliente": "Marina Oliveira Nunes",
+    "data": "2021-04-29",
+    "hora": "09:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 602.42
+  },
+  {
+    "id": 46892,
+    "cliente": "Rosana Pereira Tavares",
+    "data": "2021-04-29",
+    "hora": "10:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 548.67
+  },
+  {
+    "id": 46893,
+    "cliente": "Otávio Rocha Almeida",
+    "data": "2021-04-29",
+    "hora": "10:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 741.86
+  },
+  {
+    "id": 46894,
+    "cliente": "Gabriel Almeida Ribeiro",
+    "data": "2021-04-29",
+    "hora": "10:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 410.93
+  },
+  {
+    "id": 46895,
+    "cliente": "Yara Monteiro Correia",
+    "data": "2021-04-29",
+    "hora": "10:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 320.35
+  },
+  {
+    "id": 46896,
+    "cliente": "Bianca Campos Costa",
+    "data": "2021-04-29",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Agendado",
+    "valor": 989.93
+  },
+  {
+    "id": 46897,
+    "cliente": "Daniela Pereira Machado",
+    "data": "2021-04-29",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1321.63
+  },
+  {
+    "id": 46898,
+    "cliente": "Bianca Pinto Vieira",
+    "data": "2021-04-29",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 1002.46
+  },
+  {
+    "id": 46899,
+    "cliente": "Letícia Correia Souza",
+    "data": "2021-04-29",
+    "hora": "11:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 694.04
+  },
+  {
+    "id": 46900,
+    "cliente": "Lúcia Nascimento Reis",
+    "data": "2021-04-29",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 931.09
+  },
+  {
+    "id": 46901,
+    "cliente": "Douglas Lopes Dias",
+    "data": "2021-04-29",
+    "hora": "11:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 305.31
+  },
+  {
+    "id": 46902,
+    "cliente": "Adriana Pereira Campos",
+    "data": "2021-04-29",
+    "hora": "11:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Cancelado",
+    "valor": 814.57
+  },
+  {
+    "id": 46903,
+    "cliente": "Lúcia Moreira Fernandes",
+    "data": "2021-04-29",
+    "hora": "11:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 366.5
+  },
+  {
+    "id": 46904,
+    "cliente": "Marcos Lopes Lima",
+    "data": "2021-04-29",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1138.0
+  },
+  {
+    "id": 46905,
+    "cliente": "Débora Barbosa Lopes",
+    "data": "2021-04-29",
+    "hora": "14:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 287.83
+  },
+  {
+    "id": 46906,
+    "cliente": "Lúcia Alves Nascimento",
+    "data": "2021-04-29",
+    "hora": "15:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 265.4
+  },
+  {
+    "id": 46907,
+    "cliente": "Eduardo Moreira Lima",
+    "data": "2021-04-29",
+    "hora": "15:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1106.9
+  },
+  {
+    "id": 46908,
+    "cliente": "Wagner Tavares Oliveira",
+    "data": "2021-04-29",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 284.1
+  },
+  {
+    "id": 46909,
+    "cliente": "Antônio Ribeiro Gomes",
+    "data": "2021-04-29",
+    "hora": "16:30",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 729.24
+  },
+  {
+    "id": 46910,
+    "cliente": "Edson Marques Monteiro",
+    "data": "2021-04-30",
+    "hora": "09:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 371.41
+  },
+  {
+    "id": 46911,
+    "cliente": "Alex Mendes Cardoso",
+    "data": "2021-04-30",
+    "hora": "09:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 667.63
+  },
+  {
+    "id": 46912,
+    "cliente": "Douglas Cardoso Gomes",
+    "data": "2021-04-30",
+    "hora": "09:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1068.41
+  },
+  {
+    "id": 46913,
+    "cliente": "Adriana Barbosa Cavalcante",
+    "data": "2021-04-30",
+    "hora": "09:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 783.57
+  },
+  {
+    "id": 46914,
+    "cliente": "Adriana Rocha Cardoso",
+    "data": "2021-04-30",
+    "hora": "10:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 383.83
+  },
+  {
+    "id": 46915,
+    "cliente": "Fernanda Monteiro Moura",
+    "data": "2021-04-30",
+    "hora": "10:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 679.48
+  },
+  {
+    "id": 46916,
+    "cliente": "Renata Barros Tavares",
+    "data": "2021-04-30",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 311.54
+  },
+  {
+    "id": 46917,
+    "cliente": "Anderson Cardoso Correia",
+    "data": "2021-04-30",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 199.53
+  },
+  {
+    "id": 46918,
+    "cliente": "Tereza Vieira Cardoso",
+    "data": "2021-04-30",
+    "hora": "11:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 411.74
+  },
+  {
+    "id": 46919,
+    "cliente": "Fernanda Monteiro Correia",
+    "data": "2021-04-30",
+    "hora": "11:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Consumidor",
+    "status": "Cancelado",
+    "valor": 408.82
+  },
+  {
+    "id": 46920,
+    "cliente": "Cíntia Silva Rodrigues",
+    "data": "2021-04-30",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1173.01
+  },
+  {
+    "id": 46921,
+    "cliente": "Alex Pinto Oliveira",
+    "data": "2021-04-30",
+    "hora": "14:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 533.59
+  },
+  {
+    "id": 46922,
+    "cliente": "Lúcia Monteiro Pereira",
+    "data": "2021-04-30",
+    "hora": "14:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 772.36
+  },
+  {
+    "id": 46923,
+    "cliente": "Márcio Reis Almeida",
+    "data": "2021-04-30",
+    "hora": "14:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 604.54
+  },
+  {
+    "id": 46924,
+    "cliente": "Wagner Machado Pinto",
+    "data": "2021-04-30",
+    "hora": "14:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 631.84
+  },
+  {
+    "id": 46925,
+    "cliente": "Monique Oliveira Nascimento",
+    "data": "2021-04-30",
+    "hora": "14:20",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 563.53
+  },
+  {
+    "id": 46926,
+    "cliente": "Gustavo Nunes Vieira",
+    "data": "2021-04-30",
+    "hora": "14:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 552.6
+  },
+  {
+    "id": 46927,
+    "cliente": "Tereza Reis Mendes",
+    "data": "2021-04-30",
+    "hora": "14:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 556.8
+  },
+  {
+    "id": 46928,
+    "cliente": "Selma Tavares Mendes",
+    "data": "2021-04-30",
+    "hora": "14:40",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 755.35
+  },
+  {
+    "id": 46929,
+    "cliente": "Nelson Moreira Mendes",
+    "data": "2021-04-30",
+    "hora": "15:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 766.03
+  },
+  {
+    "id": 46930,
+    "cliente": "Pedro Nunes Teixeira",
+    "data": "2021-04-30",
+    "hora": "15:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1173.45
+  },
+  {
+    "id": 46931,
+    "cliente": "Cecília Tavares Martins",
+    "data": "2021-04-30",
+    "hora": "15:20",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 748.02
+  },
+  {
+    "id": 46932,
+    "cliente": "Márcio Moura Lima",
+    "data": "2021-04-30",
+    "hora": "15:20",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 679.43
+  },
+  {
+    "id": 46933,
+    "cliente": "Aline Carvalho Souza",
+    "data": "2021-04-30",
+    "hora": "15:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 795.55
+  },
+  {
+    "id": 46934,
+    "cliente": "Priscila Dias Vieira",
+    "data": "2021-04-30",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Agendado",
+    "valor": 904.61
+  },
+  {
+    "id": 46935,
+    "cliente": "Rafael Nascimento Lopes",
+    "data": "2021-04-30",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 874.05
+  },
+  {
+    "id": 46936,
+    "cliente": "Elaine Barros Fernandes",
+    "data": "2021-04-30",
+    "hora": "16:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 955.53
+  },
+  {
+    "id": 46937,
+    "cliente": "Igor Reis Teixeira",
+    "data": "2021-04-30",
+    "hora": "16:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 780.18
+  },
+  {
+    "id": 46938,
+    "cliente": "Débora Mendes Monteiro",
+    "data": "2021-04-30",
+    "hora": "16:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 542.3
+  },
+  {
+    "id": 46939,
+    "cliente": "Douglas Barbosa Machado",
+    "data": "2021-04-30",
+    "hora": "16:40",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Consumidor",
+    "status": "Agendado",
+    "valor": 300.4
+  },
+  {
+    "id": 46940,
+    "cliente": "Marcos Tavares Marques",
+    "data": "2021-05-03",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 1027.46
+  },
+  {
+    "id": 46941,
+    "cliente": "Vanessa Monteiro Oliveira",
+    "data": "2021-05-03",
+    "hora": "09:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 579.05
+  },
+  {
+    "id": 46942,
+    "cliente": "Rosana Ribeiro Teixeira",
+    "data": "2021-05-03",
+    "hora": "09:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 507.58
+  },
+  {
+    "id": 46943,
+    "cliente": "Gabriel Alves Nascimento",
+    "data": "2021-05-03",
+    "hora": "09:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 477.32
+  },
+  {
+    "id": 46944,
+    "cliente": "Fernanda Lopes Martins",
+    "data": "2021-05-03",
+    "hora": "10:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 489.31
+  },
+  {
+    "id": 46945,
+    "cliente": "Karla Rodrigues Nascimento",
+    "data": "2021-05-03",
+    "hora": "10:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1132.64
+  },
+  {
+    "id": 46946,
+    "cliente": "Viviane Teixeira Carvalho",
+    "data": "2021-05-03",
+    "hora": "10:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 464.06
+  },
+  {
+    "id": 46947,
+    "cliente": "Rafael Costa Tavares",
+    "data": "2021-05-03",
+    "hora": "10:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1057.82
+  },
+  {
+    "id": 46948,
+    "cliente": "Carla Fernandes Dias",
+    "data": "2021-05-03",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 655.8
+  },
+  {
+    "id": 46949,
+    "cliente": "Tereza Correia Fernandes",
+    "data": "2021-05-03",
+    "hora": "11:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Administrativo",
+    "status": "Agendado",
+    "valor": 726.05
+  },
+  {
+    "id": 46950,
+    "cliente": "João Mendes Tavares",
+    "data": "2021-05-03",
+    "hora": "11:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Agendado",
+    "valor": 434.53
+  },
+  {
+    "id": 46951,
+    "cliente": "Sônia Marques Lopes",
+    "data": "2021-05-03",
+    "hora": "11:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 1321.27
+  },
+  {
+    "id": 46952,
+    "cliente": "Cesar Alves Carvalho",
+    "data": "2021-05-03",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 798.34
+  },
+  {
+    "id": 46953,
+    "cliente": "Mariana Fernandes Silva",
+    "data": "2021-05-03",
+    "hora": "14:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 675.84
+  },
+  {
+    "id": 46954,
+    "cliente": "Tatiane Fernandes Reis",
+    "data": "2021-05-03",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 604.84
+  },
+  {
+    "id": 46955,
+    "cliente": "Anderson Barros Costa",
+    "data": "2021-05-03",
+    "hora": "14:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1478.02
+  },
+  {
+    "id": 46956,
+    "cliente": "Douglas Barros Rocha",
+    "data": "2021-05-03",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 674.4
+  },
+  {
+    "id": 46957,
+    "cliente": "Sandra Freitas Mendes",
+    "data": "2021-05-03",
+    "hora": "14:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 383.09
+  },
+  {
+    "id": 46958,
+    "cliente": "Cristina Rocha Santos",
+    "data": "2021-05-03",
+    "hora": "15:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 311.8
+  },
+  {
+    "id": 46959,
+    "cliente": "Monique Mendes Almeida",
+    "data": "2021-05-03",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Previdenciário",
+    "status": "Agendado",
+    "valor": 457.28
+  },
+  {
+    "id": 46960,
+    "cliente": "Débora Martins Nascimento",
+    "data": "2021-05-03",
+    "hora": "15:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1486.61
+  },
+  {
+    "id": 46961,
+    "cliente": "Fábio Dias Machado",
+    "data": "2021-05-03",
+    "hora": "15:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 591.1
+  },
+  {
+    "id": 46962,
+    "cliente": "André Rocha Nunes",
+    "data": "2021-05-03",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 395.71
+  },
+  {
+    "id": 46963,
+    "cliente": "Cristina Pereira Tavares",
+    "data": "2021-05-03",
+    "hora": "16:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1107.74
+  },
+  {
+    "id": 46964,
+    "cliente": "Leonardo Tavares Marques",
+    "data": "2021-05-03",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 744.32
+  },
+  {
+    "id": 46965,
+    "cliente": "Aline Gomes Moreira",
+    "data": "2021-05-03",
+    "hora": "16:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 1018.26
+  },
+  {
+    "id": 46966,
+    "cliente": "Sônia Nascimento Vieira",
+    "data": "2021-05-03",
+    "hora": "16:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 970.56
+  },
+  {
+    "id": 46967,
+    "cliente": "Sérgio Souza Cavalcante",
+    "data": "2021-05-03",
+    "hora": "16:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 457.01
+  },
+  {
+    "id": 46968,
+    "cliente": "Bruno Oliveira Castro",
+    "data": "2021-05-04",
+    "hora": "09:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1194.42
+  },
+  {
+    "id": 46969,
+    "cliente": "Juliana Teixeira Oliveira",
+    "data": "2021-05-04",
+    "hora": "09:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 378.66
+  },
+  {
+    "id": 46970,
+    "cliente": "Nelson Pinto Moura",
+    "data": "2021-05-04",
+    "hora": "09:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 753.0
+  },
+  {
+    "id": 46971,
+    "cliente": "Camila Marques Nascimento",
+    "data": "2021-05-04",
+    "hora": "09:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 324.93
+  },
+  {
+    "id": 46972,
+    "cliente": "Cíntia Cavalcante Lopes",
+    "data": "2021-05-04",
+    "hora": "10:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 1043.08
+  },
+  {
+    "id": 46973,
+    "cliente": "Maria Mendes Cardoso",
+    "data": "2021-05-04",
+    "hora": "10:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 572.35
+  },
+  {
+    "id": 46974,
+    "cliente": "Vinícius Rocha Cardoso",
+    "data": "2021-05-04",
+    "hora": "10:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1140.54
+  },
+  {
+    "id": 46975,
+    "cliente": "Aline Oliveira Dias",
+    "data": "2021-05-04",
+    "hora": "10:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Agendado",
+    "valor": 822.33
+  },
+  {
+    "id": 46976,
+    "cliente": "Letícia Gomes Pereira",
+    "data": "2021-05-04",
+    "hora": "11:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 817.9
+  },
+  {
+    "id": 46977,
+    "cliente": "Fernanda Rocha Oliveira",
+    "data": "2021-05-04",
+    "hora": "11:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 560.72
+  },
+  {
+    "id": 46978,
+    "cliente": "Rafael Nascimento Vieira",
+    "data": "2021-05-04",
+    "hora": "11:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 749.84
+  },
+  {
+    "id": 46979,
+    "cliente": "Antônio Barros Tavares",
+    "data": "2021-05-04",
+    "hora": "11:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 424.47
+  },
+  {
+    "id": 46980,
+    "cliente": "Beatriz Lima Lopes",
+    "data": "2021-05-04",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 307.91
+  },
+  {
+    "id": 46981,
+    "cliente": "Henrique Fernandes Castro",
+    "data": "2021-05-04",
+    "hora": "14:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 713.3
+  },
+  {
+    "id": 46982,
+    "cliente": "Elaine Lopes Barros",
+    "data": "2021-05-04",
+    "hora": "14:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Previdenciário",
+    "status": "Cancelado",
+    "valor": 409.92
+  },
+  {
+    "id": 46983,
+    "cliente": "Rodrigo Marques Teixeira",
+    "data": "2021-05-04",
+    "hora": "14:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1064.66
+  },
+  {
+    "id": 46984,
+    "cliente": "Vanessa Cardoso Santos",
+    "data": "2021-05-04",
+    "hora": "14:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 968.74
+  },
+  {
+    "id": 46985,
+    "cliente": "Thiago Moura Rocha",
+    "data": "2021-05-04",
+    "hora": "14:40",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 1126.11
+  },
+  {
+    "id": 46986,
+    "cliente": "Fábio Costa Marques",
+    "data": "2021-05-04",
+    "hora": "15:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 387.92
+  },
+  {
+    "id": 46987,
+    "cliente": "Daniel Nunes Oliveira",
+    "data": "2021-05-04",
+    "hora": "15:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 568.93
+  },
+  {
+    "id": 46988,
+    "cliente": "Gabriel Gomes Teixeira",
+    "data": "2021-05-04",
+    "hora": "15:20",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 538.03
+  },
+  {
+    "id": 46989,
+    "cliente": "João Gomes Carvalho",
+    "data": "2021-05-04",
+    "hora": "15:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 799.74
+  },
+  {
+    "id": 46990,
+    "cliente": "Douglas Rocha Nunes",
+    "data": "2021-05-04",
+    "hora": "15:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 367.53
+  },
+  {
+    "id": 46991,
+    "cliente": "Roberto Monteiro Moura",
+    "data": "2021-05-04",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 670.11
+  },
+  {
+    "id": 46992,
+    "cliente": "Cristina Vieira Correia",
+    "data": "2021-05-04",
+    "hora": "16:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1166.9
+  },
+  {
+    "id": 46993,
+    "cliente": "Adriana Gomes Pinto",
+    "data": "2021-05-04",
+    "hora": "16:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 565.53
+  },
+  {
+    "id": 46994,
+    "cliente": "Vanessa Souza Ribeiro",
+    "data": "2021-05-04",
+    "hora": "16:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1164.01
+  },
+  {
+    "id": 46995,
+    "cliente": "Hugo Lima Carvalho",
+    "data": "2021-05-04",
+    "hora": "16:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1041.69
+  },
+  {
+    "id": 46996,
+    "cliente": "Edson Machado Freitas",
+    "data": "2021-05-04",
+    "hora": "16:40",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Cancelado",
+    "valor": 792.67
+  },
+  {
+    "id": 46997,
+    "cliente": "Selma Cardoso Araújo",
+    "data": "2021-05-04",
+    "hora": "16:40",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 354.97
+  },
+  {
+    "id": 46998,
+    "cliente": "Paulo Correia Fernandes",
+    "data": "2021-05-05",
+    "hora": "09:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 503.0
+  },
+  {
+    "id": 46999,
+    "cliente": "Rafael Lopes Oliveira",
+    "data": "2021-05-05",
+    "hora": "09:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 863.5
+  },
+  {
+    "id": 47000,
+    "cliente": "Fernanda Silva Dias",
+    "data": "2021-05-05",
+    "hora": "09:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 314.57
+  },
+  {
+    "id": 47001,
+    "cliente": "Gustavo Silva Gomes",
+    "data": "2021-05-05",
+    "hora": "09:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1041.4
+  },
+  {
+    "id": 47002,
+    "cliente": "Yara Teixeira Correia",
+    "data": "2021-05-05",
+    "hora": "09:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 640.77
+  },
+  {
+    "id": 47003,
+    "cliente": "Maria Lopes Alves",
+    "data": "2021-05-05",
+    "hora": "09:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 902.66
+  },
+  {
+    "id": 47004,
+    "cliente": "Júlio Fernandes Rodrigues",
+    "data": "2021-05-05",
+    "hora": "09:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 282.53
+  },
+  {
+    "id": 47005,
+    "cliente": "Márcio Lopes Ribeiro",
+    "data": "2021-05-05",
+    "hora": "10:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 547.67
+  },
+  {
+    "id": 47006,
+    "cliente": "Fábio Cavalcante Cardoso",
+    "data": "2021-05-05",
+    "hora": "10:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 571.03
+  },
+  {
+    "id": 47007,
+    "cliente": "Camila Oliveira Costa",
+    "data": "2021-05-05",
+    "hora": "10:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 871.21
+  },
+  {
+    "id": 47008,
+    "cliente": "João Araújo Costa",
+    "data": "2021-05-05",
+    "hora": "10:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1241.25
+  },
+  {
+    "id": 47009,
+    "cliente": "Marina Rodrigues Lopes",
+    "data": "2021-05-05",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 645.7
+  },
+  {
+    "id": 47010,
+    "cliente": "Marina Teixeira Alves",
+    "data": "2021-05-05",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1129.31
+  },
+  {
+    "id": 47011,
+    "cliente": "Paulo Tavares Oliveira",
+    "data": "2021-05-05",
+    "hora": "11:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 264.88
+  },
+  {
+    "id": 47012,
+    "cliente": "Priscila Moreira Lima",
+    "data": "2021-05-05",
+    "hora": "11:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 548.72
+  },
+  {
+    "id": 47013,
+    "cliente": "Bruno Mendes Araújo",
+    "data": "2021-05-05",
+    "hora": "11:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1319.33
+  },
+  {
+    "id": 47014,
+    "cliente": "Paulo Freitas Moura",
+    "data": "2021-05-05",
+    "hora": "11:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 991.36
+  },
+  {
+    "id": 47015,
+    "cliente": "Camila Vieira Barbosa",
+    "data": "2021-05-05",
+    "hora": "11:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1046.74
+  },
+  {
+    "id": 47016,
+    "cliente": "Wagner Nunes Reis",
+    "data": "2021-05-05",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 664.13
+  },
+  {
+    "id": 47017,
+    "cliente": "Pedro Alves Campos",
+    "data": "2021-05-05",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1429.37
+  },
+  {
+    "id": 47018,
+    "cliente": "Júlio Fernandes Moreira",
+    "data": "2021-05-05",
+    "hora": "14:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 633.03
+  },
+  {
+    "id": 47019,
+    "cliente": "Caio Pereira Costa",
+    "data": "2021-05-05",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 994.7
+  },
+  {
+    "id": 47020,
+    "cliente": "Gustavo Moura Barros",
+    "data": "2021-05-05",
+    "hora": "15:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1145.81
+  },
+  {
+    "id": 47021,
+    "cliente": "Rosana Pinto Alves",
+    "data": "2021-05-05",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 659.43
+  },
+  {
+    "id": 47022,
+    "cliente": "Gabriel Machado Vieira",
+    "data": "2021-05-05",
+    "hora": "15:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 724.7
+  },
+  {
+    "id": 47023,
+    "cliente": "Diego Nunes Barros",
+    "data": "2021-05-05",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 377.6
+  },
+  {
+    "id": 47024,
+    "cliente": "Camila Machado Rocha",
+    "data": "2021-05-05",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 756.88
+  },
+  {
+    "id": 47025,
+    "cliente": "Thiago Alves Mendes",
+    "data": "2021-05-05",
+    "hora": "16:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 408.85
+  },
+  {
+    "id": 47026,
+    "cliente": "Otávio Dias Mendes",
+    "data": "2021-05-05",
+    "hora": "16:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 602.04
+  },
+  {
+    "id": 47027,
+    "cliente": "Caio Correia Nunes",
+    "data": "2021-05-05",
+    "hora": "17:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Cancelado",
+    "valor": 294.84
+  },
+  {
+    "id": 47028,
+    "cliente": "Ana Cavalcante Freitas",
+    "data": "2021-05-05",
+    "hora": "17:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 896.65
+  },
+  {
+    "id": 47029,
+    "cliente": "Rosana Freitas Castro",
+    "data": "2021-05-06",
+    "hora": "09:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 980.67
+  },
+  {
+    "id": 47030,
+    "cliente": "Thiago Mendes Barros",
+    "data": "2021-05-06",
+    "hora": "09:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 535.31
+  },
+  {
+    "id": 47031,
+    "cliente": "Bianca Cavalcante Barros",
+    "data": "2021-05-06",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 716.46
+  },
+  {
+    "id": 47032,
+    "cliente": "Antônio Rocha Barros",
+    "data": "2021-05-06",
+    "hora": "09:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 623.29
+  },
+  {
+    "id": 47033,
+    "cliente": "Aline Tavares Carvalho",
+    "data": "2021-05-06",
+    "hora": "09:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 677.2
+  },
+  {
+    "id": 47034,
+    "cliente": "Lúcia Souza Cardoso",
+    "data": "2021-05-06",
+    "hora": "09:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 588.73
+  },
+  {
+    "id": 47035,
+    "cliente": "Juliana Dias Correia",
+    "data": "2021-05-06",
+    "hora": "10:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 490.05
+  },
+  {
+    "id": 47036,
+    "cliente": "Gustavo Castro Moura",
+    "data": "2021-05-06",
+    "hora": "10:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 705.27
+  },
+  {
+    "id": 47037,
+    "cliente": "Alex Marques Vieira",
+    "data": "2021-05-06",
+    "hora": "10:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 380.07
+  },
+  {
+    "id": 47038,
+    "cliente": "Carla Pinto Marques",
+    "data": "2021-05-06",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 276.56
+  },
+  {
+    "id": 47039,
+    "cliente": "Caio Barbosa Araújo",
+    "data": "2021-05-06",
+    "hora": "10:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 888.53
+  },
+  {
+    "id": 47040,
+    "cliente": "Alex Freitas Castro",
+    "data": "2021-05-06",
+    "hora": "11:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 460.9
+  },
+  {
+    "id": 47041,
+    "cliente": "Raquel Machado Moreira",
+    "data": "2021-05-06",
+    "hora": "11:00",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 769.36
+  },
+  {
+    "id": 47042,
+    "cliente": "Henrique Vieira Lima",
+    "data": "2021-05-06",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 349.32
+  },
+  {
+    "id": 47043,
+    "cliente": "Nelson Costa Almeida",
+    "data": "2021-05-06",
+    "hora": "11:30",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 682.57
+  },
+  {
+    "id": 47044,
+    "cliente": "Priscila Lopes Teixeira",
+    "data": "2021-05-06",
+    "hora": "11:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 935.89
+  },
+  {
+    "id": 47045,
+    "cliente": "Ricardo Barros Pereira",
+    "data": "2021-05-06",
+    "hora": "11:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 359.33
+  },
+  {
+    "id": 47046,
+    "cliente": "Wagner Rodrigues Araújo",
+    "data": "2021-05-06",
+    "hora": "14:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 433.8
+  },
+  {
+    "id": 47047,
+    "cliente": "Lúcia Araújo Freitas",
+    "data": "2021-05-06",
+    "hora": "14:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Agendado",
+    "valor": 578.23
+  },
+  {
+    "id": 47048,
+    "cliente": "Alex Fernandes Castro",
+    "data": "2021-05-06",
+    "hora": "14:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 437.46
+  },
+  {
+    "id": 47049,
+    "cliente": "Henrique Castro Moura",
+    "data": "2021-05-06",
+    "hora": "15:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 514.43
+  },
+  {
+    "id": 47050,
+    "cliente": "Juliana Tavares Rodrigues",
+    "data": "2021-05-06",
+    "hora": "15:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 524.34
+  },
+  {
+    "id": 47051,
+    "cliente": "Leonardo Cardoso Almeida",
+    "data": "2021-05-06",
+    "hora": "15:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 751.33
+  },
+  {
+    "id": 47052,
+    "cliente": "Adriana Nunes Moura",
+    "data": "2021-05-06",
+    "hora": "15:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 443.55
+  },
+  {
+    "id": 47053,
+    "cliente": "Sônia Reis Fernandes",
+    "data": "2021-05-06",
+    "hora": "16:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 473.08
+  },
+  {
+    "id": 47054,
+    "cliente": "Yara Moreira Costa",
+    "data": "2021-05-06",
+    "hora": "16:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 367.0
+  },
+  {
+    "id": 47055,
+    "cliente": "Aline Fernandes Pinto",
+    "data": "2021-05-06",
+    "hora": "16:30",
+    "advogado": "Raphaela Silva Freitas",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 492.77
+  },
+  {
+    "id": 47056,
+    "cliente": "Thiago Tavares Moura",
+    "data": "2021-05-06",
+    "hora": "17:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 908.76
+  },
+  {
+    "id": 47057,
+    "cliente": "Bianca Machado Araújo",
+    "data": "2021-05-07",
+    "hora": "09:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 677.5
+  },
+  {
+    "id": 47058,
+    "cliente": "Ricardo Reis Santos",
+    "data": "2021-05-07",
+    "hora": "09:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Consumidor",
+    "status": "Agendado",
+    "valor": 416.53
+  },
+  {
+    "id": 47059,
+    "cliente": "Tatiane Moura Machado",
+    "data": "2021-05-07",
+    "hora": "09:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1121.64
+  },
+  {
+    "id": 47060,
+    "cliente": "Nelson Campos Correia",
+    "data": "2021-05-07",
+    "hora": "09:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1006.09
+  },
+  {
+    "id": 47061,
+    "cliente": "Débora Monteiro Oliveira",
+    "data": "2021-05-07",
+    "hora": "09:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 409.8
+  },
+  {
+    "id": 47062,
+    "cliente": "Sônia Tavares Correia",
+    "data": "2021-05-07",
+    "hora": "09:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 437.05
+  },
+  {
+    "id": 47063,
+    "cliente": "Paulo Pinto Marques",
+    "data": "2021-05-07",
+    "hora": "10:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 789.24
+  },
+  {
+    "id": 47064,
+    "cliente": "Paulo Gomes Castro",
+    "data": "2021-05-07",
+    "hora": "10:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 963.78
+  },
+  {
+    "id": 47065,
+    "cliente": "Beatriz Oliveira Campos",
+    "data": "2021-05-07",
+    "hora": "10:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 332.63
+  },
+  {
+    "id": 47066,
+    "cliente": "Marcos Rocha Gomes",
+    "data": "2021-05-07",
+    "hora": "10:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 512.97
+  },
+  {
+    "id": 47067,
+    "cliente": "Yara Castro Araújo",
+    "data": "2021-05-07",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 769.47
+  },
+  {
+    "id": 47068,
+    "cliente": "Rafael Tavares Barbosa",
+    "data": "2021-05-07",
+    "hora": "11:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 502.05
+  },
+  {
+    "id": 47069,
+    "cliente": "Hugo Monteiro Tavares",
+    "data": "2021-05-07",
+    "hora": "11:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1186.21
+  },
+  {
+    "id": 47070,
+    "cliente": "Patrícia Nascimento Dias",
+    "data": "2021-05-07",
+    "hora": "11:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Agendado",
+    "valor": 626.88
+  },
+  {
+    "id": 47071,
+    "cliente": "Larissa Nascimento Rocha",
+    "data": "2021-05-07",
+    "hora": "11:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Agendado",
+    "valor": 733.03
+  },
+  {
+    "id": 47072,
+    "cliente": "Tereza Correia Lima",
+    "data": "2021-05-07",
+    "hora": "11:30",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 797.07
+  },
+  {
+    "id": 47073,
+    "cliente": "Ricardo Pereira Costa",
+    "data": "2021-05-07",
+    "hora": "11:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1133.64
+  },
+  {
+    "id": 47074,
+    "cliente": "Fábio Cardoso Correia",
+    "data": "2021-05-07",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 985.43
+  },
+  {
+    "id": 47075,
+    "cliente": "Diego Cardoso Barbosa",
+    "data": "2021-05-07",
+    "hora": "14:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 368.74
+  },
+  {
+    "id": 47076,
+    "cliente": "Paula Gomes Correia",
+    "data": "2021-05-07",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 570.87
+  },
+  {
+    "id": 47077,
+    "cliente": "Antônio Nascimento Tavares",
+    "data": "2021-05-07",
+    "hora": "14:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 641.79
+  },
+  {
+    "id": 47078,
+    "cliente": "Fernanda Oliveira Rodrigues",
+    "data": "2021-05-07",
+    "hora": "14:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 211.4
+  },
+  {
+    "id": 47079,
+    "cliente": "Renata Campos Cardoso",
+    "data": "2021-05-07",
+    "hora": "14:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 442.2
+  },
+  {
+    "id": 47080,
+    "cliente": "Larissa Mendes Araújo",
+    "data": "2021-05-07",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 201.34
+  },
+  {
+    "id": 47081,
+    "cliente": "Cristina Ribeiro Costa",
+    "data": "2021-05-07",
+    "hora": "14:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 407.25
+  },
+  {
+    "id": 47082,
+    "cliente": "Tereza Mendes Martins",
+    "data": "2021-05-07",
+    "hora": "15:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 414.22
+  },
+  {
+    "id": 47083,
+    "cliente": "André Teixeira Pereira",
+    "data": "2021-05-07",
+    "hora": "15:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Previdenciário",
+    "status": "Cancelado",
+    "valor": 511.55
+  },
+  {
+    "id": 47084,
+    "cliente": "João Freitas Almeida",
+    "data": "2021-05-07",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Administrativo",
+    "status": "Concluído",
+    "valor": 279.31
+  },
+  {
+    "id": 47085,
+    "cliente": "Bruno Martins Moura",
+    "data": "2021-05-07",
+    "hora": "15:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 348.04
+  },
+  {
+    "id": 47086,
+    "cliente": "Fábio Mendes Nascimento",
+    "data": "2021-05-07",
+    "hora": "15:30",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 349.86
+  },
+  {
+    "id": 47087,
+    "cliente": "Vanessa Pereira Lopes",
+    "data": "2021-05-07",
+    "hora": "15:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 496.94
+  },
+  {
+    "id": 47088,
+    "cliente": "Daniela Gomes Lima",
+    "data": "2021-05-07",
+    "hora": "16:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 393.31
+  },
+  {
+    "id": 47089,
+    "cliente": "André Costa Rodrigues",
+    "data": "2021-05-07",
+    "hora": "16:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 943.51
+  },
+  {
+    "id": 47090,
+    "cliente": "Daniela Castro Barros",
+    "data": "2021-05-07",
+    "hora": "16:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Família",
+    "status": "Cancelado",
+    "valor": 733.47
+  },
+  {
+    "id": 47091,
+    "cliente": "Caio Machado Nunes",
+    "data": "2021-05-07",
+    "hora": "16:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 745.28
+  },
+  {
+    "id": 47092,
+    "cliente": "Pedro Mendes Gomes",
+    "data": "2021-05-07",
+    "hora": "16:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1197.41
+  },
+  {
+    "id": 47093,
+    "cliente": "Hugo Santos Rocha",
+    "data": "2021-05-07",
+    "hora": "16:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 899.5
+  },
+  {
+    "id": 47094,
+    "cliente": "Solange Pereira Lopes",
+    "data": "2021-05-07",
+    "hora": "16:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 348.6
+  },
+  {
+    "id": 47095,
+    "cliente": "Adriana Nascimento Moura",
+    "data": "2021-05-07",
+    "hora": "16:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Consumidor",
+    "status": "Concluído",
+    "valor": 350.98
+  },
+  {
+    "id": 47096,
+    "cliente": "Bianca Teixeira Pereira",
+    "data": "2021-05-10",
+    "hora": "09:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 499.08
+  },
+  {
+    "id": 47097,
+    "cliente": "Lucas Santos Cavalcante",
+    "data": "2021-05-10",
+    "hora": "09:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 901.26
+  },
+  {
+    "id": 47098,
+    "cliente": "Nelson Castro Cavalcante",
+    "data": "2021-05-10",
+    "hora": "09:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 835.24
+  },
+  {
+    "id": 47099,
+    "cliente": "Otávio Costa Mendes",
+    "data": "2021-05-10",
+    "hora": "09:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Agendado",
+    "valor": 1175.6
+  },
+  {
+    "id": 47100,
+    "cliente": "Gustavo Marques Barros",
+    "data": "2021-05-10",
+    "hora": "10:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1042.8
+  },
+  {
+    "id": 47101,
+    "cliente": "Juliana Mendes Castro",
+    "data": "2021-05-10",
+    "hora": "10:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 240.53
+  },
+  {
+    "id": 47102,
+    "cliente": "Diego Castro Almeida",
+    "data": "2021-05-10",
+    "hora": "10:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Cancelado",
+    "valor": 671.15
+  },
+  {
+    "id": 47103,
+    "cliente": "Bianca Almeida Silva",
+    "data": "2021-05-10",
+    "hora": "10:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Previdenciário",
+    "status": "Concluído",
+    "valor": 314.68
+  },
+  {
+    "id": 47104,
+    "cliente": "Daniela Lopes Ribeiro",
+    "data": "2021-05-10",
+    "hora": "11:00",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 992.07
+  },
+  {
+    "id": 47105,
+    "cliente": "Sandra Almeida Souza",
+    "data": "2021-05-10",
+    "hora": "11:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 747.66
+  },
+  {
+    "id": 47106,
+    "cliente": "Igor Tavares Pereira",
+    "data": "2021-05-10",
+    "hora": "11:30",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 366.53
+  },
+  {
+    "id": 47107,
+    "cliente": "Marina Araújo Pinto",
+    "data": "2021-05-10",
+    "hora": "11:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1099.55
+  },
+  {
+    "id": 47108,
+    "cliente": "Aline Martins Vieira",
+    "data": "2021-05-10",
+    "hora": "14:00",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 261.67
+  },
+  {
+    "id": 47109,
+    "cliente": "Lucas Teixeira Pinto",
+    "data": "2021-05-10",
+    "hora": "14:00",
+    "advogado": "Ana Carolina Araujo Carolino",
+    "areaJuridica": "Consumidor",
+    "status": "Cancelado",
+    "valor": 678.19
+  },
+  {
+    "id": 47110,
+    "cliente": "Carla Machado Dias",
+    "data": "2021-05-10",
+    "hora": "14:00",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 1120.06
+  },
+  {
+    "id": 47111,
+    "cliente": "Adriana Alves Pereira",
+    "data": "2021-05-10",
+    "hora": "14:30",
+    "advogado": "Livia De Oliveira Queiroz",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 1106.84
+  },
+  {
+    "id": 47112,
+    "cliente": "Bianca Martins Lopes",
+    "data": "2021-05-10",
+    "hora": "14:40",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Administrativo",
+    "status": "Agendado",
+    "valor": 241.36
+  },
+  {
+    "id": 47113,
+    "cliente": "Cesar Monteiro Mendes",
+    "data": "2021-05-10",
+    "hora": "14:40",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Trabalhista",
+    "status": "Concluído",
+    "valor": 257.57
+  },
+  {
+    "id": 47114,
+    "cliente": "Leonardo Monteiro Tavares",
+    "data": "2021-05-10",
+    "hora": "15:00",
+    "advogado": "Gabriel Athaydes Bodan",
+    "areaJuridica": "Família",
+    "status": "Cancelado",
+    "valor": 526.21
+  },
+  {
+    "id": 47115,
+    "cliente": "Edson Carvalho Marques",
+    "data": "2021-05-10",
+    "hora": "15:20",
+    "advogado": "Fernanda Nascimento Silveira Vargas",
+    "areaJuridica": "Família",
+    "status": "Concluído",
+    "valor": 254.78
+  },
+  {
+    "id": 47116,
+    "cliente": "Viviane Souza Martins",
+    "data": "2021-05-10",
+    "hora": "15:20",
+    "advogado": "Marina Menezes Vinhaes",
+    "areaJuridica": "Cível",
+    "status": "Concluído",
+    "valor": 1132.15
+  },
+  {
+    "id": 47117,
+    "cliente": "João Freitas Silva",
+    "data": "2021-05-10",
+    "hora": "15:30",
+    "advogado": "Hanna Gabriella Martins De Albuquerque",
+    "areaJuridica": "Trabalhista",
+    "status": "Cancelado",
+    "valor": 542.14
+  }
+]
